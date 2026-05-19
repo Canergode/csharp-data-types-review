@@ -1,0 +1,43 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DataTypesReview 
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            ReviewDataTypes();
+            Console.ReadLine();
+        }
+
+        private static void ReviewDataTypes()
+        {
+            // Boolean variables 
+            bool isCorrect = true;
+            bool isEqual = "Istanbul" == "Ankara"; // false
+
+            // Integer and string variables 
+            int number = 5;
+            string name = "John";
+
+            // If-else condition 
+            if(number>5)
+            {
+                Console.WriteLine("Number is greater than 5.");
+            }
+            else
+            {
+                Console.WriteLine("Number is less than or equal to 5.");
+            }
+            // Float suffix f and decimal suffix m 
+            var floatValue = 98f;
+            var decimalValue = 80m;
+        }
+    }
+
+}
